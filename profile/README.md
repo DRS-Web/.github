@@ -14,7 +14,6 @@
 <br/>
 
 [![Website](https://img.shields.io/badge/drs--web.co.uk-222222?style=for-the-badge&logo=googlechrome&logoColor=white)](https://drs-web.co.uk)
-[![Email](https://img.shields.io/badge/hello@drs--web.co.uk-222222?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@drs-web.co.uk)
 [![Portfolio](https://img.shields.io/badge/View_Portfolio-222222?style=for-the-badge&logo=artstation&logoColor=white)](https://drs-web.co.uk/portfolio/)
 
 </div>
@@ -23,7 +22,7 @@
 
 ## 👋 Who We Are
 
-We're a North West UK web development and IT consultancy — working with businesses, startups, and community organisations to build digital products that genuinely drive results.
+We're a North West UK web development and IT consultancy - working with businesses, startups, and community organisations to build digital products that genuinely drive results.
 
 Our approach is **partnership-first**. We're not here to hand you a finished product and disappear. We embed with your team, understand your goals, and build solutions designed to grow with you — from the first line of code to long-term support.
 
@@ -108,14 +107,13 @@ Our repositories are **private** — client projects, internal tools, and produc
 
 <div align="center">
 
-| Client | Sector |
+| Client | Background |
 |---|---|
 | [**Deliver Media**](https://drs-web.co.uk/portfolio-item/deliver-media/) | Media & Marketing |
 | [**Sole Survivor CIC**](https://drs-web.co.uk/portfolio-item/sole-survivor-cic/) | Community / Social Enterprise |
-| [**The Recoverist Podcast**](https://drs-web.co.uk/portfolio-item/the-recoverist-podcast/) | Media / Health |
-| [**Bongos Bingo**](https://drs-web.co.uk) | Events & Entertainment |
+| [**The Recoverist Podcast**](https://drs-web.co.uk/portfolio-item/the-recoverist-podcast/) | Recovery-based Podcast |
 | [**Mind**](https://drs-web.co.uk) | Charity / Mental Health |
-| [**Make-a.meme**](https://drs-web.co.uk/portfolio-item/make-a-meme/) | Consumer Web App |
+| [**Make-a.meme**](https://drs-web.co.uk/portfolio-item/make-a-meme/) | Meme Editing & Indexing |
 
 </div>
 
@@ -131,21 +129,6 @@ This isn't charity. It's a genuine partnership — we provide the technology, yo
 
 ---
 
-## 📊 Why It Matters
-
-<div align="center">
-
-| Stat | What It Means |
-|---|---|
-| **28%** of small businesses have no website | We could change that for you |
-| **88%** of mobile time is spent in apps | Are you capturing that attention? |
-| **400%** potential conversion uplift from better UX | Your journey could be working harder |
-| **£190 Billion** lost to poor checkout design annually | Let's make sure that's not your revenue |
-
-</div>
-
----
-
 ## 🚀 Work With Us
 
 Whether you're a growing business in Liverpool, a startup in Manchester, or a community organisation in Wirral — we'd love to talk.
@@ -158,7 +141,7 @@ Whether you're a growing business in Liverpool, a startup in Manchester, or a co
 
 <br/>
 
-📧 **[hello@drs-web.co.uk](mailto:hello@drs-web.co.uk)** &nbsp;·&nbsp; 🌐 **[drs-web.co.uk](https://drs-web.co.uk)**
+🌐 **[drs-web.co.uk](https://drs-web.co.uk)**
 
 <br/>
 
