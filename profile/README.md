@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner -->
-<img src="https://drs-web.co.uk/wp-content/uploads/2025/09/White-Text-Black-Shadow-e1758035555703.png" alt="DRS Web" width="260"/>
+<img src="https://drs-web.co.uk/wp-content/uploads/2025/09/White-Text-Black-Shadow-e1758035555703.png" alt="DRS Web" width="180"/>
 
 <br/>
 
