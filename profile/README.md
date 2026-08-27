@@ -124,11 +124,12 @@ Our repositories are **private** — client projects, internal tools, and produc
 
 ## 🌱 Community Partnerships
 
-We offer **free website development** to qualifying community organisations and CICs across the North West — particularly those supporting neurodiverse individuals or providing sensory-friendly services.
+We offer **free website development** to qualifying community organisations and CICs across the North West - particularly those supporting neurodiverse individuals or providing sensory-friendly services.
 
-This isn't charity. It's a genuine partnership — we provide the technology, you focus on the people.
+If you're interested in a partnership here, let us know - we provide the tech, you focus on the people.
+Most recent project for this was a Next+WordPress bespoke build here: [Weapons Down Wirral CIC](https://weaponsdownwirral.org). "Community fitness, awareness, training & helping young people through positive role models and lived experience."
 
-**Eligible organisations in Liverpool, Manchester, Wirral, Chester and beyond** → [Find out more](https://drs-web.co.uk/community-websites/)
+**Eligible organisations in Liverpool, Manchester, Wirral, Chester and beyond** → [Find out more](https://drs-web.co.uk/community-websites/).
 
 ---
 
