@@ -22,11 +22,11 @@
 
 ## 👋 Who?
 
-We're a North West UK web development and IT consultancy - working with businesses, startups, and community organisations to build digital products that genuinely drive results.
+DRS Web a North West UK web development and IT consultancy - working with businesses, startups, and community organisations to build digital products that genuinely drive results.
 
-Our approach is **partnership-first**. We're not here to hand you a finished product and disappear. We embed with your team, understand your goals, and build solutions designed to grow with you — from the first line of code to long-term support.
+Our approach is **partnership-first**, here to hand you a finished product and stick around to build with you. Embedded into your team, understanding your goals, and building solutions designed to grow.
 
-> *"Our main aim is to help you by innovating and creating modern web, app and IT solutions."*
+> *"Innovating and creating modern web, app and IT solutions."*
 
 ---
 
