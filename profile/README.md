@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner -->
-<img src="https://staging.drs-web.co.uk/wp-content/uploads/2025/09/White-Text-Black-Shadow-e1758035555703.png" alt="DRS Web" width="260"/>
+<img src="https://drs-web.co.uk/wp-content/uploads/2025/09/White-Text-Black-Shadow-e1758035555703.png" alt="DRS Web" width="260"/>
 
 <br/>
 
@@ -20,7 +20,7 @@
 
 ---
 
-## 👋 Who We Are
+## 👋 Who?
 
 We're a North West UK web development and IT consultancy - working with businesses, startups, and community organisations to build digital products that genuinely drive results.
 
@@ -30,7 +30,7 @@ Our approach is **partnership-first**. We're not here to hand you a finished pro
 
 ---
 
-## 🛠️ What We Build
+## 🛠️ What?
 
 <table>
 <tr>
@@ -65,7 +65,7 @@ Cloud-first infrastructure across AWS, Azure, and Google Cloud. From initial set
 
 ---
 
-## 💻 Our Tech Stack
+## 💻 How?
 
 <div align="center">
 
@@ -83,6 +83,9 @@ Cloud-first infrastructure across AWS, Azure, and Google Cloud. From initial set
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
+![Claude](https://img.shields.io/badge/Claude_Code-555?style=for-the-badge&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/OpenAI-Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Z.AI](https://img.shields.io/badge/Z.AI-000?style=for-the-badge&logo=zai&logoColor=white)
 </div>
 
 ---
